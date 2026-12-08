@@ -2,13 +2,35 @@
 
 [Portfolio](../README.md) · [Team repository](https://github.com/Ben-jamin-H/MSBA-Capstone-Case-Group-Work)
 
-![Retool](https://img.shields.io/badge/Retool-App%20Builder-41596b?style=flat-square)
-![React and TypeScript](https://img.shields.io/badge/React-TypeScript-41596b?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-41596b?style=flat-square)
+*MSBA group capstone · Retool · React and TypeScript · PostgreSQL*
 
-*MSBA group capstone · Fundraising analytics and stewardship prototype*
+## My contribution
 
-PBS Utah needs to identify donors likely to reach $1,200 in annual giving and decide which current major donors to contact before their giving declines. Our prototype combines a ranked outreach queue with dashboards for acquisition and retention. Fundraisers can review the evidence behind a recommendation and record the next action in the same app.
+I designed the donor intelligence dashboard and outreach workflow. The case surfaced a gap between identifying donors to contact and recording what happened after a call. Fundraisers needed a shared place to log attempts, outcomes, and notes, then see who was assigned and when to follow up. I designed the Retool interface around that sequence, with executive metrics and a calling queue connected to the same donor records.
+
+The design closes the feedback loop through database writeback. A fundraiser can select a donor from the queue, review the donor’s giving history and risk signals, and record a call, gift, or follow-up. The saved activity and assignment state are available the next time someone opens the record or reloads the queue.
+
+## Dashboard walkthrough
+
+All screenshots show synthetic demo data.
+
+### 1. Decide who to contact
+
+The calling queue puts priority retention cases first and lets fundraisers filter by assignment, status, risk, or overdue follow-up.
+
+![Donor Calling Work Queue with donor groups, filters, priorities, and due dates](../images/pbs-donor-work-queue.png)
+
+### 2. Review the donor’s context
+
+The donor drawer brings risk signals, giving history, and current assignment together so fundraisers can prepare for the call.
+
+![Donor profile showing retention risk, giving history, and current assignment](../images/pbs-donor-profile.png)
+
+### 3. Record what happened and plan the next touch
+
+The outreach panel lets fundraisers log the call outcome and notes, assign ownership, adjust priority, schedule a follow-up, and record a gift.
+
+![Outreach panel with call logging, assignment, priority, follow-up, and donation controls](../images/pbs-donor-outreach.png)
 
 ## What the analysis showed
 
@@ -22,7 +44,7 @@ Recall measures the share of next-year major donors captured by the list. The of
 
 The group used rolling fiscal-year validation for prospect ranking and tested a simple logistic regression against operational benchmarks. The bundled FY2026 outputs provide a 1,000-person prospect list, 2,000 longer-horizon nurture records, and 131 current major-donor risk records. The app’s scores are uncalibrated rankings. Suggested ask amounts and contact dates follow explicit rules, and outreach and gift activity in the demo is simulated.
 
-**My contribution.** I contributed the untuned logistic regression candidate, the former- versus never-major analysis of ranked lists, and the saved scoring model that disables contact flags at scoring time. My EDA contributions included clustered bootstrapping, lapsed-donor segmentation, threshold baselines, and legacy giving indicators.
+**Additional analysis.** I contributed the untuned logistic regression candidate, the former- versus never-major analysis of ranked lists, and the saved scoring model that disables contact flags at scoring time. My EDA contributions included clustered bootstrapping, lapsed-donor segmentation, threshold baselines, and legacy giving indicators.
 
 [Group modeling notebook](https://github.com/Ben-jamin-H/MSBA-Capstone-Case-Group-Work/blob/main/modeling/pbs_utah_group_modeling.qmd) · [Group exploratory analysis](https://github.com/Ben-jamin-H/MSBA-Capstone-Case-Group-Work/blob/main/pbs_utah_group_eda.qmd)
 
@@ -36,10 +58,6 @@ The group used rolling fiscal-year validation for prospect ranking and tested a 
 | Data Package | Review validation checks and download the generated package, including import CSVs, data dictionary, and provenance notes. |
 
 Retool supports the dashboard and the database writes behind the queue. A fundraiser can go from a KPI or ranked list to a donor record, record an action, and see the saved activity on later reads.
-
-<!-- Add the dashboard screenshot here after committing it.
-![Executive Dashboard showing major giving at risk and fundraising KPIs](images/executive-dashboard.png)
--->
 
 ## Architecture
 
@@ -68,11 +86,3 @@ The app runs in Retool App Builder with a configured Retool Database resource. T
 In a configured Retool demo workspace, bind the backend functions to the demo database and use `backend/data/tables.ts`, the schema notes, and the SQL queries to check the required tables and keys. Open the app to trigger seeding, then verify the Data Package checks and save a sample outreach action. Use an isolated demo database because the release import can replace source and demo rows. The GitHub portfolio can be maintained by committing Markdown and reviewed export files directly.
 
 [Retool App Builder documentation](https://docs.retool.com/build/apps/concepts/app-builder)
-
-<!--
-Screenshot checklist
-1. Capture the Executive Dashboard first, with the major-giving-at-risk KPI and its context visible.
-2. Capture the Work Queue with a synthetic donor drawer open and actions visible. Save as images/work-queue.png.
-3. Optionally capture Model Performance with the historical comparison or retention tab. Save as images/model-performance.png.
-Use a consistent browser width and theme. Crop the browser chrome and workspace identifiers, use only synthetic demo records, and add descriptive alt text. Enable image markup only after the corresponding files are committed.
--->
