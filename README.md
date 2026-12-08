@@ -2,21 +2,21 @@
 
 [LinkedIn](https://www.linkedin.com/in/erin-bednarik-rhia-214a271a5/) · [Email](mailto:U6062992@UTAH.EDU)
 
-I am a data analyst with a background in healthcare systems and data management, with experience working across tools such as Epic, OnBase, and SQL-based environments. My work focuses on transforming complex, real-world data into actionable insights that support operational and clinical decision-making.
+I’m a Business Data Analyst at University of Utah Health and a Registered Health Information Administrator (RHIA). I build SQL reporting tools and Tableau dashboards for revenue cycle, health information management, and patient access teams. I work with those teams to define what to measure and design reports they can use in their day-to-day work.
 
-I am particularly interested in healthcare analytics and data-driven problem solving, with an emphasis on data quality, reproducibility, and clear communication of results. My experience working with large, imperfect datasets has strengthened my ability to identify data issues, design scalable solutions, and translate technical findings into meaningful outcomes.
+My background in healthcare informatics and Epic workflows shapes how I approach dashboard design. I start with the decision someone needs to make, then work backward to the data they need and the actions they should be able to take.
 
 ## Featured project · PBS Utah Donor Intelligence
 
-![MSBA Capstone](https://img.shields.io/badge/MSBA-Capstone-41596b?style=flat-square)
-![Retool](https://img.shields.io/badge/Retool-App%20Builder-41596b?style=flat-square)
-![Python](https://img.shields.io/badge/Modeling-Python-41596b?style=flat-square)
+*MSBA group capstone · Retool · Fundraising analytics*
 
-**How should a fundraising team spend its next hour?** Our MSBA capstone explored how PBS Utah could find future major donors while protecting the relationships that already sustain major giving. We built a Retool prototype that brings prospect rankings, retention risk, and day-to-day outreach into one workflow.
+**I designed the donor intelligence dashboard and calling workflow.** The capstone addressed a gap in the outreach workflow we studied. Fundraisers needed a shared way to see who to contact, record call attempts and outcomes, and pick up the next follow-up with the prior conversation in view.
 
-**My contribution.** I contributed the untuned logistic regression candidate, the breakdown of ranked lists by former versus never-major donors, and a saved scoring model that switches off contact flags when scoring. I also contributed clustered bootstrap analysis and giving-history indicators to the team’s exploratory analysis.
+Retool let me design a closed feedback loop. The calling queue surfaces at-risk major donors and promising prospects. From the same screen, fundraisers can open a donor’s profile, log calls and notes, schedule follow-ups, and record gifts. Retool writes those actions to the database so the queue and donor history reflect what happened and what’s due next.
 
-**What we found.** In the final presentation benchmarks, prior-year giving captured 75.4% of next-year major donors in the top 1,000. An officer-style ranking captured 81.6%, close to the model’s 82.1%. The analysis pointed to retaining current major donors as the bigger opportunity. The app demonstrates how fundraisers could act on that finding using synthetic data.
+![Donor Calling Work Queue showing at-risk donors, assignments, and follow-up dates](images/pbs-donor-work-queue.png)
+
+*Donor Calling Work Queue using synthetic demo data.*
 
 [Read the capstone case study](pbs-utah-donor-intelligence/README.md) · [Explore the team repository](https://github.com/Ben-jamin-H/MSBA-Capstone-Case-Group-Work)
 
