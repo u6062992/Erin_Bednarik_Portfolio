@@ -10,9 +10,11 @@ My background in healthcare informatics and Epic workflows shapes how I approach
 
 *MSBA group capstone · Retool · Fundraising analytics*
 
-**I designed the donor intelligence dashboard and calling workflow.** The capstone addressed a gap in the outreach workflow we studied. Fundraisers needed a shared way to see who to contact, record call attempts and outcomes, and pick up the next follow-up with the prior conversation in view.
+After federal funding cuts, PBS Utah needed a way to decide where its fundraising team could make the most of its time. Our capstone set out to identify which donors were likely to reach $1,200 in annual giving and which current major donors were at risk of falling below that mark. We evaluated prospect rankings at 1,000 names, about as many as the outreach team could work in a year.
 
-Retool let me design a closed feedback loop. The calling queue surfaces at-risk major donors and promising prospects. From the same screen, fundraisers can open a donor’s profile, log calls and notes, schedule follow-ups, and record gifts. Retool writes those actions to the database so the queue and donor history reflect what happened and what’s due next.
+In our final backtests, ranking by prior-year giving identified 75.4% of next-year major donors in the top 1,000. A simple rule that prioritized former major donors captured 81.6%, close to the predictive model’s 82.1%. The bigger opportunity was retention. In the case data, new major donors added about $111,000 a year while giving from existing major donors fell by about $113,000.
+
+That finding shaped the dashboard and calling workflow I designed. The Retool queue puts the highest-priority retention cases first, then surfaces promising prospects. It also addresses a gap in the outreach workflow we studied. Fundraisers needed a shared place to record what happened after they picked up the phone. From the queue, they can open a donor’s profile, log a call and its outcome, add notes, schedule a follow-up, or record a gift. Retool saves those actions to the database, so the next person opening the queue can see what happened and what’s due. That closes the loop between deciding who to contact and recording the outcome.
 
 ![Donor Calling Work Queue showing at-risk donors, assignments, and follow-up dates](images/pbs-donor-work-queue.png)
 
